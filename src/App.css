@@ -2,7 +2,7 @@
   max-width: 640px;
   margin: 0 auto;
   padding: 40px 24px 80px;
-}
+}            
 
 .app-header {
   border-bottom: 2px solid var(--brown);
@@ -82,7 +82,7 @@
   padding: 24px;
   text-align: center;
   margin-bottom: 20px;
-}
+}    
 
 .preview-img {
   max-width: 100%;
